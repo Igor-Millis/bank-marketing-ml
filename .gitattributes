@@ -1,0 +1,3 @@
+# Scripts de shell precisam de LF, senão quebram dentro do container Linux
+*.sh text eol=lf
+Dockerfile text eol=lf

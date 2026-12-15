@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.env
+
+# o modelo é gerado pelo treino (no Docker ou com python -m bankml.train)
+model/artifacts/
+
+.DS_Store
+.vscode/
+.idea/

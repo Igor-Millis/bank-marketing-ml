@@ -1,0 +1,22 @@
+# Mesmo tema escuro do meu portfólio (igormillis): fundo quase preto, teal de destaque.
+[theme]
+base = "dark"
+primaryColor = "#6cc4c9"
+backgroundColor = "#0b0e11"
+secondaryBackgroundColor = "#0f1317"
+textColor = "#e6e8ea"
+borderColor = "#1f272e"
+# mesmas fontes do site
+font = "Geist:https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap"
+headingFont = "Geist:https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap"
+codeFont = "Geist Mono:https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&display=swap"
+
+[client]
+toolbarMode = "minimal"
+showSidebarNavigation = true
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false

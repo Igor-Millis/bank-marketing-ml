@@ -1,0 +1,39 @@
+# Configuração do treino.
+# Deixei tudo que muda com frequência aqui, pra não ter número mágico espalhado no código.
+
+data:
+  path: data/bank-additional-full.csv
+  separator: ";"
+  target: "y"
+
+  # duration = duração da última ligação. Ela só existe DEPOIS que a ligação acontece,
+  # então usar isso pra prever seria trapaça (vazamento de dados). Fica de fora.
+  drop_columns:
+    - duration
+
+split:
+  test_size: 0.20        # 20% guardado pro teste final, que eu só olho uma vez
+  validation_size: 0.20  # 20% do restante pra escolher modelo e threshold
+  random_state: 42
+
+# Os dois candidatos que eu comparo. Ganha quem tiver o maior PR-AUC na validação
+# (com só ~11% de "sim", acurácia e ROC-AUC enganam bastante).
+models:
+  logistic_regression:
+    C: 0.5
+    max_iter: 2000
+  hist_gradient_boosting:
+    learning_rate: 0.05
+    max_iter: 400
+    max_leaf_nodes: 31
+    min_samples_leaf: 40
+    l2_regularization: 1.0
+
+# Threshold: em vez de 0.5 fixo, eu escolho o corte que maximiza o F1 na validação.
+threshold:
+  metric: f1
+
+output:
+  dir: artifacts
+  model_file: model.joblib
+  metadata_file: metadata.json
