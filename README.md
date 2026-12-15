@@ -1,5 +1,7 @@
 # Para quem ligar primeiro? — Propensão em telemarketing bancário
 
+**App no ar:** https://bank-marketing-ml-7qvo.onrender.com (plano grátis do Render: a primeira visita pode levar ~1 min para acordar o servidor)
+
 Modelo de machine learning que ordena uma lista de clientes pela chance de aceitarem um
 depósito a prazo. Ele roda por trás de uma **API REST (FastAPI)** e de uma **web app (Streamlit)**, e
 cada camada fica no seu próprio container.
