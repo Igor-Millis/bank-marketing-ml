@@ -1,0 +1,10 @@
+# Deploy no Render: um único web service Docker, plano grátis.
+# O Render injeta a variável PORT e o start.sh já sobe o Streamlit nela.
+services:
+  - type: web
+    name: bank-marketing-ml
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /_stcore/health
+    autoDeploy: true

@@ -1,14 +1,3 @@
----
-title: Para quem ligar primeiro?
-emoji: 📞
-colorFrom: blue
-colorTo: yellow
-sdk: docker
-app_port: 7860
-pinned: false
-short_description: Propensão em telemarketing bancário (FastAPI+Streamlit)
----
-
 # Para quem ligar primeiro? — Propensão em telemarketing bancário
 
 Modelo de machine learning que ordena uma lista de clientes pela chance de aceitarem um
@@ -107,7 +96,8 @@ cd webapp && API_URL=http://localhost:8000 streamlit run Home.py          # term
 ### Produção (um container só)
 
 O `Dockerfile` da raiz junta as três camadas numa imagem só: treina no build, sobe a API em
-`127.0.0.1:8000` e expõe o Streamlit na porta `7860`. Eu uso essa imagem no Hugging Face Spaces.
+`127.0.0.1:8000` e expõe o Streamlit na porta definida por `PORT` (7860 por padrão). É essa imagem que roda em produção
+no Render, configurado pelo `render.yaml`.
 
 ## Usando a API
 
