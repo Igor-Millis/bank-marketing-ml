@@ -1,3 +1,14 @@
+---
+title: Para quem ligar primeiro?
+emoji: 📞
+colorFrom: blue
+colorTo: yellow
+sdk: docker
+app_port: 7860
+pinned: false
+short_description: Propensão em telemarketing bancário (FastAPI+Streamlit)
+---
+
 # Para quem ligar primeiro? — Propensão em telemarketing bancário
 
 Modelo de machine learning que ordena uma lista de clientes pela chance de aceitarem um
